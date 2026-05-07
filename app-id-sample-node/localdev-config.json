@@ -1,0 +1,8 @@
+{
+  "clientId": "76d9ee7e-1ca4-4bac-8d83-612b7052de84",
+  "tenantId": "6e64cec5-fffd-4a0b-8a0b-0bda9c5127c8",
+  "secret": "ZWQzYWEzNDQtMGVkYS00ZDQ2LWE0NGEtYmQ2ODZhYzEzNTY0",
+  "oauthServerUrl": "https://au-syd.appid.cloud.ibm.com/oauth/v4/6e64cec5-fffd-4a0b-8a0b-0bda9c5127c8",
+  "profilesUrl": "https://au-syd.appid.cloud.ibm.com",
+  "redirectUri": "http://localhost:3000/ibm/bluemix/appid/callback"
+}

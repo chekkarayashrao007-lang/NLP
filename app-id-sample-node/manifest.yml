@@ -1,0 +1,3 @@
+applications:
+- name: AppID91-node-6e64cec5-fffd-4a0b-8a0b-0bda9c5127c8
+  memory: 256M
